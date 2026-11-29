@@ -9,10 +9,10 @@ export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.avif",
 
 	// 名字
-	name: "Hyde",
+	name: "展展",
 
 	// 个人签名
-	bio: "Hello, I'm Hyde.",
+	bio: "Hello, I'm 展展",
 
 	// 链接配置
 	// 已经预装的图标集：fa7-brands，fa7-regular，fa7-solid，material-symbols，simple-icons
@@ -24,32 +24,34 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "GitHub",
 			icon: "fa7-brands:github",
-			url: "https://github.com/Seasir-Hyde/Firefly-hyde",
-			showName: false,
+			url: "https://github.com/lizongzhan666",
+			showName: true,
 		},
 		{
-			name: "Email",
-			icon: "fa7-solid:envelope",
-			url: "mailto:seasir666@gmail.com",
-			showName: false,
+			name: "哔哩哔哩",
+			icon: "fa7-brands:bilibili",
+			url: "https://space.bilibili.com/1497748030
+",
+			showName: true,
 		},
 		{
-			name: "RSS",
-			icon: "fa7-solid:rss",
-			url: "/rss/",
-			showName: false,
+			name: "微信",
+			icon: "fa7-brands:weixin",
+			url: "https://cos.lzzhub.top/tupian/weixin.png",
+			showName: true,
 		},
 		{
-			name: "cnb",
-			icon: "tdesign:logo-cnb-filled",
-			url: "https://cnb.cool/W3C/Hyde/Firefly-hyde",
-			showName: false,
+			name: "QQ",
+			icon: "fa7-brands:qq",
+			url: "https://qm.qq.com/q/IQKvBLG9GO
+",
+			showName: true,
 		},
 		{
 			name: "Telegram",
 			icon: "fa7-brands:telegram",
 			url: "https://t.me/seasir_Bot",
-			showName: false,
+			showName: true,
 		},
 	],
 };
