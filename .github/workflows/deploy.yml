@@ -24,7 +24,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 22.23.0
+          node-version: 22.24.0
           cache: 'pnpm'
 
       # 4. 安装项目依赖
@@ -47,3 +47,5 @@ jobs:
           local-dir: ./dist/   # 本地要上传的目录
           server-dir: /        # 上传到服务器 FTP 根目录（FTP 账号已绑定网站目录）
           dangerous-clean-slate: false # 不要清空服务器原有的其他文件，只覆盖同名文件
+          timeout: 300000           # 5 分钟超时，防止传输中断
+          passive-mode: true        # 强制被动模式（GitHub Actions 必须）
