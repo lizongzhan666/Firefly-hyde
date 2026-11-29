@@ -62,8 +62,8 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 支持远程视频URL，本地视频请放在 public/assets/videos/ 目录下
 		// playerUrl: "/assets/videos/firefly.mp4",
 		playerUrl: [
-			// "https://resource-ai.helplook.net/docker_production/4lkf7aju/faq/files/6a36dfc116662.mp4",
-			"https://t.alcy.cc/acgapi/acg/ndmz.mp4",
+			// "https://cos.lzzhub.top/shiping/zhoushenmusicmv.mp4",
+			"https://cos.lzzhub.top/shiping/zhoushenmusicmv.mp4",
 		],
 	},
 	// 横幅壁纸和全屏壁纸共享配置
@@ -71,19 +71,19 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 壁纸遮罩暗度，让横幅文字显示更清晰，0-1之间，值越大越暗
 		dimOpacity: 0.2,
 		// 多视频播放模式："order" 顺序循环，"random" 随机切换（仅当 playerUrl 为数组时生效）
-		playerMode: "random",
+		playerMode: "order",
 		// 主页横幅文字
 		homeText: {
 			// 是否启用主页横幅文字
 			enable: true,
 			// 主页横幅主标题
-			title: "Hyde Blog 🎉",
+			title: "展展的成长笔记 🎉",
 			// 主页横幅主标题字体大小
-			titleSize: "4.5rem",
+			titleSize: "3.5rem",
 			// 主页横幅副标题
-			subtitle: ["欲买桂花同载酒，终不似，少年游！", "花有重开日，人无再少年"],
+			subtitle: ["欲买桂花同载酒，终不似，少年游！", "花有重开日，人无再少年！"],
 			// 主页横幅副标题字体大小
-			subtitleSize: "1.5rem",
+			subtitleSize: "1.1rem",
 			typewriter: {
 				// 是否启用打字机效果
 				// 打字机开启 → 循环显示所有副标题
@@ -94,7 +94,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				// 删除速度（毫秒）
 				deleteSpeed: 50,
 				// 完全显示后的暂停时间（毫秒）
-				pauseTime: 2000,
+				pauseTime: 5000,
 			},
 			// 是否显示标题下方的链接图标
 			linksEnable: true,
@@ -104,30 +104,33 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 				{
 					name: "GitHub",
 					icon: "fa7-brands:github",
-					url: "https://github.com/Seasir-Hyde/Firefly-hyde",
+					url: "https://github.com/lizongzhan666",
 					showName: true,
 				},
 				{
-					name: "Email",
-					icon: "fa7-solid:envelope",
-					url: "seasir666@gmail.com",
+					name: "哔哩哔哩",
+					icon: "fa7-brands:bilibili",
+					url: "https://space.bilibili.com/1497748030",
+					showName: true,
 				},
 				{
-					name: "Sponsor",
-					icon: "material-symbols:favorite",
-					url: "https://seasir.top/sponsor/",
+					name: "微信",
+					icon: "fa7-brands:weixin",
+					url: "https://cos.lzzhub.top/tupian/weixin.png",
+					showName: true,
 				},
 				{
-					name: "RSS",
-					icon: "fa7-solid:rss",
-					url: "/rss/",
+					name: "QQ",
+					icon: "fa7-brands:qq",
+					url: "https://qm.qq.com/q/IQKvBLG9GO",
+					showName: true,
 				},
 			],
 		},
 		// 壁纸轮播配置，横幅壁纸和全屏壁纸共享，仅在配置多张图片时生效
 		carousel: {
 			// 是否启用壁纸轮播；关闭时保持每次刷新随机显示一张
-			enable: false,
+			enable: true,
 			// 轮播切换间隔（毫秒）
 			interval: 5000,
 			// 过渡效果: 'fade' 渐变 | 'zoom' 缩放 | 'slide' 滑动 | 'kenburns' 旋转木马
@@ -187,11 +190,11 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 层级，确保壁纸在背景层
 		zIndex: -1,
 		// 壁纸透明度
-		opacity: 0.8,
+		opacity: 0.6,
 		// 背景模糊度
 		blur: 10,
 		// 卡片透明度，0-1之间，值越小越透明
-		cardOpacity: 0.6,
+		cardOpacity: 0.3,
 	},
 	// 全屏壁纸模式特有配置
 	// 壁纸模糊度(blur)、卡片透明度(cardOpacity)、层级(zIndex) 复用上方 overlay 模式的配置；
