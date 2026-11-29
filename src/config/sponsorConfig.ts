@@ -28,7 +28,7 @@ export const sponsorConfig: SponsorConfig = {
 			// 收款码图片路径（需要放在 public 目录下）
 			qrCode: "/assets/images/sponsor/alipay.png",
 			link: "",
-			description: "使用 支付宝 扫码打赏",
+			description: "请使用您的支付宝扫码打赏",
 			enabled: true,
 		},
 		{
@@ -36,7 +36,7 @@ export const sponsorConfig: SponsorConfig = {
 			icon: "fa7-brands:weixin",
 			qrCode: "/assets/images/sponsor/wechat.png",
 			link: "",
-			description: "使用 微信 扫码打赏",
+			description: "请使用您的微信扫码打赏",
 			enabled: true,
 		},
 		{
@@ -48,7 +48,7 @@ export const sponsorConfig: SponsorConfig = {
 			enabled: false,
 		},
 		{
-			name: "爱发电",
+			name: "为爱发电",
 			icon: "simple-icons:afdian",
 			qrCode: "",
 			link: "https://ifdian.net/a/cuteleaf",
@@ -64,7 +64,7 @@ export const sponsorConfig: SponsorConfig = {
 			name: "Hyde",
 			avatar: "/favicon/favicon.ico",
 			amount: "¥200",
-			date: "2026-04-28",
+			date: "2026-04-30",
 		},
 
 		// 示例：匿名打赏者
@@ -72,7 +72,7 @@ export const sponsorConfig: SponsorConfig = {
 			name: "匿名用户",
 			// avatar: "",
 			amount: "¥20",
-			date: "2025-10-01",
+			date: "2026-10-01",
 		},
 	],
 };
