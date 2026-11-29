@@ -5,10 +5,10 @@ import type { FriendLink, FriendsPageConfig } from "../types/friendsConfig";
 // 友链页面配置
 export const friendsPageConfig: FriendsPageConfig = {
 	// 页面标题，如果留空则使用 i18n 中的翻译
-	title: "友链墙",
+	title: "我的朋友们",
 
 	// 页面描述文本，如果留空则使用 i18n 中的翻译
-	description: "",
+	description: "这里是我朋友们的聚集地",
 
 	// 是否显示底部自定义内容（friends.mdx 中的内容）
 	showCustomContent: false, 	// 本站信息、申请表单、注意事项已内联，故关闭
@@ -17,37 +17,37 @@ export const friendsPageConfig: FriendsPageConfig = {
 	showComment: false,
 
 	// 是否开启随机排序配置，如果开启，就会忽略权重，构建时进行一次随机排序
-	randomizeSort: false,
+	randomizeSort: true,
 
 	// 本站点信息（用于友链申请表单，请改为你自己的站点信息）
 	site: {
-		name: "Hyde Blog",
-		desc: "人心中的成见是一座大山",
-		url: "https://seasir.top",
-		avatar: "https://seasir.top/assets/avatar.avif",
+		name: "展展的成长笔记",
+		desc: "记录那些生活中的小美好",
+		url: "https://blog.lzzhub.xyz",
+		avatar: "https://blog.lzzhub.xyz/assets/avatar.avif",
 	},
 
 	// 注意事项
 	notes: [
 		{
-			title: "互换原则",
-			content: "请先将本站添加到您的友链页面，确认后会添加您的友链",
+			title: "友链互换的小原则",
+			content: "请您先将本网站添加到您的友链页面，待自动确认后就会直接添加您的友链",
 		},
 		{
-			title: "链接维护",
-			content: "友链网站长期无法访问或内容违规，将会被移除",
+			title: "友链维护的小规则",
+			content: "您的友链网站如果长期无法访问或出现任何内容违规，将会被移除，感谢您的理解",
 		},
 		{
-			title: "内容要求",
-			content: "内容积极向上，不含有任何含色情/反动/暴力等违法违规内容",
+			title: "友链内容的小要求",
+			content: "您的友链内容需要积极向上，不得含有任何色情/反动/暴力等严重违法违规的内容",
 		},
 		{
-			title: "站点要求",
-			content: "支持 HTTPS，以原创内容为主，能够正常访问且有持续更新",
+			title: "友链站点的小需求",
+			content: "建议您的友链网站开启并支持HTTPS加密访问，以保护您的网站安全，同时以原创内容为主，并且能够正常访问且持续有更新",
 		},
 		{
-			title: "通过审核",
-			content: "工作日 48 小时内，节假日顺延",
+			title: "友链自动通过审核的时效",
+			content: "在您的友链成功提交之后的数小时内会自动通过审核",
 		},
 	],
 };
