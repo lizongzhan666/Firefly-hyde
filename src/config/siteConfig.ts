@@ -61,22 +61,22 @@ export const siteConfig: SiteConfig = {
 	title: "展展的成长笔记",
 
 	// 站点副标题
-	subtitle: "记录那些成长中的美好回忆",
+	subtitle: "记录那些生活中的小美好",
 
 	// 站点 URL
 	site_url: "https://blog.lzzhub.xyz",
 
 	// 站点描述
 	description:
-		"展展的成长笔记是一个记录博客搭建教程、分享教程、个人随笔，技术探索与生活记录的网站，所有全部都在这里",
+		"展展的成长笔记是一个记录博客搭建教程、分享教程、个人随笔，技术探索与生活记录的网站，所有小美好全部都在这里",
 
 	// 站点关键词
 	keywords: [
 		"ZhanZhan Blog",
 		"个人博客主题",
-		"Astro",
-		"ACGN",
-		"博客",
+		"Astro主题",
+		"成长笔记",
+		"博客网站",
 		"技术博客",
 		"静态博客",
 		"现代化博客",
