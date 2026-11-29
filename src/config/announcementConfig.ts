@@ -5,14 +5,14 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "",
 
 	// 公告内容
-	content: "👋🏻 Hi，我是Hyde，欢迎您！",
+	content: "👋🏻 你好，我是展展，热烈欢迎您的到来！",
 
 	// 是否允许用户关闭公告
-	closable: false,
+	closable: true,
 
 	link: {
 		// 启用链接
-		enable: true,
+		enable: false,
 		// 链接文本
 		text: "了解更多",
 		// 链接 URL
