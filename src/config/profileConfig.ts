@@ -30,8 +30,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "哔哩哔哩",
 			icon: "fa7-brands:bilibili",
-			url: "https://space.bilibili.com/1497748030
-",
+			url: "https://space.bilibili.com/1497748030",
 			showName: true,
 		},
 		{
@@ -43,8 +42,7 @@ export const profileConfig: ProfileConfig = {
 		{
 			name: "QQ",
 			icon: "fa7-brands:qq",
-			url: "https://qm.qq.com/q/IQKvBLG9GO
-",
+			url: "https://qm.qq.com/q/IQKvBLG9GO",
 			showName: true,
 		},
 		{
