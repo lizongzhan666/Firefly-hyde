@@ -13,14 +13,14 @@ const pages = resolvePageToggles({
 	// 友链页面开关
 	friends: true,
 	// 留言板页面开关，需要配置评论系统
-	guestbook: true,
+	guestbook: false,
 
 	// ── 我的 (My) ──────────────────────────────────
 
 	// 动态页面开关
 	dynamic: true,
 	// 项目展示页开关
-	projects: true,
+	projects: false,
 	// 相册页面开关
 	gallery: true,
 	// 书签导航页面开关
@@ -28,51 +28,51 @@ const pages = resolvePageToggles({
 	// 哔哩哔哩追番页面开关
 	bilibili: true,
 	// 番组计划页面开关
-	bangumi: true,
+	bangumi: false,
 	// VNDB页面开关
-	vndb: true,
+	vndb: false,
 	// MyAnimeList页面开关
-	mal: true,
+	mal: false,
 	// 设备页面开关
 	devices: true,
 	// 日记页面开关
 	diary: true,
 	// 项目页面开关
-	projects: true,
+	projects: false,
 	// 时间线页面开关
-	timeline: true,
+	timeline: false,
 	// 技能页面开关
-	skills: true,
+	skills: false,
 	// 追番页面开关
-	anime: true,
+	anime: false,
 	// 音乐可视化页面开关
 	music: true,
 	// 足迹地图页面开关
-	places: true,
+	places: false,
 
 	// ── 关于 (About) ──────────────────────────────────
 
 	// 打赏页面开关
-	sponsor: true,
+	sponsor: false,
 });
 
 export const siteConfig: SiteConfig = {
 	// 站点标题
-	title: "Hyde Blog",
+	title: "展展的成长笔记",
 
 	// 站点副标题
-	subtitle: "人心中的成见是一座大山",
+	subtitle: "记录那些成长中的美好回忆",
 
 	// 站点 URL
-	site_url: "https://seasir.top",
+	site_url: "https://blog.lzzhub.xyz",
 
 	// 站点描述
 	description:
-		"Hyde 是一个记录折腾博客搭建教程、分享教程、随笔感悟，技术探索与生活记录，都在这里。",
+		"展展的成长笔记是一个记录博客搭建教程、分享教程、个人随笔，技术探索与生活记录的网站，所有全部都在这里",
 
 	// 站点关键词
 	keywords: [
-		"Hyde",
+		"ZhanZhan Blog",
 		"个人博客主题",
 		"Astro",
 		"ACGN",
@@ -111,7 +111,7 @@ export const siteConfig: SiteConfig = {
 	// 网站Card样式配置
 	card: {
 		// 是否开启卡片边框和阴影，开启后让网站更有立体感
-		border: false,
+		border: true,
 		// 是否让卡片风格跟随主题色相
 		followTheme: true,
 	},
@@ -132,7 +132,7 @@ export const siteConfig: SiteConfig = {
 	// 导航栏配置
 	navbar: {
 		// 导航栏Logo
-		// 支持三种类型：
+		// 支持四种类型：
 		// 1. Astro图标库: { type: "icon", value: "material-symbols:home-pin-outline" }
 		// 2. 本地图片（public目录，不优化）: { type: "image", value: "/assets/images/logo.webp", alt: "Logo" }
 		// 3. 本地图片（src目录，自动优化但会增加构建时间）: { type: "image", value: "assets/images/logo.webp", alt: "Logo" }
@@ -147,7 +147,7 @@ export const siteConfig: SiteConfig = {
 			alt: "🍀",
 		},
 		// 导航栏标题
-		title: "Hyde",
+		title: "展展的成长笔记",
 		// 全宽导航栏，导航栏是否占满屏幕宽度
 		widthFull: true,
 		// 导航菜单对齐方式，left：左对齐，center：居中
@@ -162,7 +162,7 @@ export const siteConfig: SiteConfig = {
 	},
 
 	// 站点开始日期，用于统计运行天数
-	siteStartDate: "2026-04-27",
+	siteStartDate: "2026-11-29",
 
 	// 站点时区（IANA 时区字符串），用于格式化bangumi、rss里的构建日期时间等等..
 	// 示例："Asia/Shanghai", "UTC", 如果为空，则按照构建服务器的时区进行时区转换
@@ -181,14 +181,14 @@ export const siteConfig: SiteConfig = {
 		ownerLocation: {
 			lng: 113.321276,
 			lat: 23.119376,
-			label: "中国尊",
+			label: "中国",
 		},
 	},
 	// 日记页面配置
 	diary: {
 		// 默认头像
 		defaultAvatar:
-			"https://i.postimg.cc/7YLVJqnp/wei-xin-tu-pian-2026-05-07-020150-883.jpg",
+			"https://cos.lzzhub.top/tupian/boke.jpg",
 	},
 
 	// 说说页面封面配置（微信朋友圈风格）
@@ -248,9 +248,9 @@ export const siteConfig: SiteConfig = {
 			// 标签数量，设为 0 则不限制
 			tagCount: 3,
 			// 是否显示字数
-			showWords: false,
+			showWords: true,
 			// 是否显示阅读时间
-			showReadingTime: false,
+			showReadingTime: true,
 		},
 		// 底部 PostStats 统计信息显示控制
 		// 如果tagsPosition设置为"bottom"，则stats将不显示
@@ -265,13 +265,13 @@ export const siteConfig: SiteConfig = {
 		// 网格布局配置，仅在 defaultMode 为 "grid" 或允许切换布局时生效
 		grid: {
 			// 是否开启瀑布流布局，同时有封面图和无封面图的混合文章推荐开启
-			masonry: false,
+			masonry: true,
 			// 网格模式卡片最小宽度(px)，浏览器根据容器宽度自动计算列数
 			columnWidth: 320,
 			// 网格模式封面是否撑满卡片贴边
 			// true：封面顶到卡片左右和上边缘，只有上面两角是圆角
 			// false：封面按卡片内边距内缩，上、左、右留出间距，四角都是圆角
-			coverFullWidth: false,
+			coverFullWidth: true,
 		},
 	},
 
@@ -294,7 +294,7 @@ export const siteConfig: SiteConfig = {
 		// 文章页底部的"上次编辑时间"卡片开关
 		showLastModified: true,
 		// 文章过期阈值（天数），超过此天数才显示"上次编辑"卡片
-		outdatedThreshold: 30,
+		outdatedThreshold: 1,
 		// 是否显示文章页的分享按钮
 		share: true,
 		// 是否显示上一篇/下一篇文章导航
@@ -321,7 +321,7 @@ export const siteConfig: SiteConfig = {
 	// ── Bilibili配置 ──────────────────────────────────
 	bilibili: {
 		// 你的 Bilibili 用户 UID
-		uid: "38932988",
+		uid: "1497748030",
 	},
 
 	// ── 番组计划bangumi配置 ──────────────────────────────────
@@ -388,8 +388,8 @@ export const siteConfig: SiteConfig = {
 	music: {
 		playlists: [
 			{
-				id: "8056096645",
-				name: "我的收藏",
+				id: "3828496476",
+				name: "我的喜欢",
 				server: "netease",
 				type: "playlist",
 			},
@@ -409,15 +409,15 @@ export const siteConfig: SiteConfig = {
 		// - "both": 同时输出 AVIF 和 WebP（浏览器自动选择最佳格式）
 		formats: "webp",
 		// 图片压缩质量 (1-100)，值越低体积越小但质量越差，推荐 70-85
-		quality: 85,
+		quality: 100,
 		// 为特定域名的图片添加 referrerpolicy="no-referrer" 属性
 		// 支持通配符 *，例如：["i0.hdslb.com", "*.bilibili.com"]
 		// 可解决指定域名图片加载时的 403 问题（如防盗链图片）
 		noReferrerDomains: [
-			"*.hdslb.com",
-			"*.bilibili.com",
-			"*.myanimelist.net",
-			"*.vndb.org",
+			"*.lzzhub.top",
+			"*.lzzhub.xyz",
+			"blog.lzzhub.top",
+			"blog.lzzhub.xyz",
 		],
 	},
 
