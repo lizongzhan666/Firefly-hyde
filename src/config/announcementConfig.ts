@@ -2,10 +2,10 @@ import type { AnnouncementConfig } from "../types/announcementConfig";
 
 export const announcementConfig: AnnouncementConfig = {
 	// 公告标题
-	title: "",
+	title: "公告板",
 
 	// 公告内容
-	content: "👋🏻 你好，我是展展，热烈欢迎您的到来！",
+	content: "👋🏻 这位人间小可爱你好，我是展展，热烈欢迎你的到来~",
 
 	// 是否允许用户关闭公告
 	closable: true,
