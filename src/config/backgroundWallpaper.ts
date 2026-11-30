@@ -63,7 +63,7 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// playerUrl: "/assets/videos/firefly.mp4",
 		playerUrl: [
 			// "https://cos.lzzhub.top/shiping/zhoushen-younizaideshijie.mp4",
-			"",
+			"https://cos.lzzhub.top/shiping/zhoushen-younizaideshijie.mp4",
 		],
 	},
 	// 横幅壁纸和全屏壁纸共享配置
